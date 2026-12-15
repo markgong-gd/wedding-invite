@@ -25,14 +25,17 @@ jobs:
           node-version: 20
           cache: npm
 
+      - uses: actions/configure-pages@v5
+        id: pages
+
       - run: npm ci
 
       - run: npm run build
         env:
-          # GitHub Pages 部署在 /仓库名/ 子路径下；绑定自定义域名后改成 /
-          BASE_PATH: /${{ github.event.repository.name }}/
-
-      - uses: actions/configure-pages@v5
+          # 用 configure-pages 输出的 base_path：
+          # 默认是 /仓库名/，绑定自定义域名后会变成空字符串，
+          # 这样本地和自定义域名都不需要手动改配置。
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
 
       - uses: actions/upload-pages-artifact@v3
         with:
