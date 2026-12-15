@@ -65,10 +65,10 @@ npm run preview    # 本地预览构建产物
 ```html
 <title>沈砚清 &amp; 苏晚棠 · 婚礼邀请函</title>
 <meta name="description" content="2027年5月20日（星期四）· 杭州 · 湖畔厅 · 西湖国宾馆">
-<meta property="og:image" content="https://你的域名.example/thumbnail.jpg">
+<meta property="og:image" content="https://markgong-gd.github.io/wedding-invite/thumbnail.jpg">
 ```
 
-部署拿到域名后，把 `og:url`、`og:image` 里的 `https://你的域名.example/` 换成真实域名。
+当前 `og:url` / `og:image` 已指向 GitHub Pages 地址；以后换域名时把这两行一起改掉。
 **这一步是微信转发卡片能显示缩略图的关键**，不换的话卡片可能是空白图。
 
 ### 3) 换照片
