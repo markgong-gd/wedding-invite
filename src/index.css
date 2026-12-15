@@ -1,0 +1,44 @@
+body {
+  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC',
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+
+  text-align: center;
+  margin: 0 auto;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+  background-color: #E0E7D9;
+}
+
+/*
+ * 原来用的是两款韩文字体（HSSanTokki / SUITE），加载自 jsDelivr。
+ * 中文请帖不需要韩文字形，换成系统自带的宋体/衬线字体栈：
+ *  - 标题、名字仍然保留原项目那种「衬线 + 温润」的调性；
+ *  - 不依赖外部 CDN，弱网和国内环境更稳，也少两个请求。
+ * 仍沿用原来的两个字体族名，这样各处 TSX 里的 font-family 不用改。
+ */
+@font-face {
+  font-family: 'HSSanTokki20-Regular';
+  src: local('Songti SC'), local('STSong'), local('Source Han Serif SC'),
+    local('Noto Serif SC'), local('SimSun');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'SUITE-Regular';
+  src: local('PingFang SC'), local('Hiragino Sans GB'), local('Microsoft YaHei'),
+    local('Noto Sans SC');
+  font-weight: 400;
+  font-style: normal;
+}

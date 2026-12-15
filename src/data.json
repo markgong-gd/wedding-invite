@@ -1,0 +1,124 @@
+{
+  "greeting": {
+    "title": "沈砚清 💍 苏晚棠\n我们结婚啦！",
+    "message": "我们结婚啦。\n\n彼此陪伴的这些年，\n是我们最想珍藏的时光。\n如今要一起走向新的人生，\n想把这份喜悦，亲手交给你。",
+    "host": {
+      "groom": {
+        "name": "沈砚清",
+        "relation": "之子",
+        "parents": [
+          {
+            "relation": "父亲",
+            "name": "沈明远"
+          },
+          {
+            "relation": "母亲",
+            "name": "周文静"
+          }
+        ]
+      },
+      "bride": {
+        "name": "苏晚棠",
+        "relation": "之女",
+        "parents": [
+          {
+            "relation": "父亲",
+            "name": "苏建华"
+          },
+          {
+            "relation": "母亲",
+            "name": "林秀兰"
+          }
+        ]
+      }
+    },
+    "eventDetail": "2027年5月20日（星期四）11:58\n杭州 · 湖畔厅 · 西湖国宾馆"
+  },
+  "hostInfo": [
+    {
+      "host": "新郎方",
+      "accountInfo": [
+        {
+          "name": "沈砚清",
+          "relation": "新郎",
+          "bank": "招商银行",
+          "account": "6225 0000 0000 0000",
+          "kakaopayAccount": "",
+          "tossAccount": ""
+        },
+        {
+          "name": "沈明远",
+          "relation": "父亲",
+          "bank": "招商银行",
+          "account": "6225 0000 0000 0000"
+        },
+        {
+          "name": "周文静",
+          "relation": "母亲",
+          "bank": "招商银行",
+          "account": "6225 0000 0000 0000"
+        }
+      ]
+    },
+    {
+      "host": "新娘方",
+      "accountInfo": [
+        {
+          "name": "苏晚棠",
+          "relation": "新娘",
+          "bank": "工商银行",
+          "account": "6222 0000 0000 0000",
+          "kakaopayAccount": "",
+          "tossAccount": ""
+        },
+        {
+          "name": "苏建华",
+          "relation": "父亲",
+          "bank": "工商银行",
+          "account": "6222 0000 0000 0000"
+        },
+        {
+          "name": "林秀兰",
+          "relation": "母亲",
+          "bank": "工商银行",
+          "account": "6222 0000 0000 0000"
+        }
+      ]
+    }
+  ],
+  "mapInfo": {
+    "address1": "杭州 · 湖畔厅 · 西湖国宾馆",
+    "address2": "杭州市西湖区北山街 88 号\n湖畔厅（一楼）\n0571-0000-0000",
+    "amap": "https://uri.amap.com/marker?position=120.1291445,30.2394137&name=%E8%A5%BF%E6%B9%96%E5%9B%BD%E5%AE%BE%E9%A6%86&src=invite",
+    "baiduMap": "https://api.map.baidu.com/marker?location=30.2394137,120.1291445&title=%E8%A5%BF%E6%B9%96%E5%9B%BD%E5%AE%BE%E9%A6%86&content=%E6%9D%AD%E5%B7%9E%E5%B8%82%E8%A5%BF%E6%B9%96%E5%8C%BA%E5%8C%97%E5%B1%B1%E8%A1%97%2018%20%E5%8F%B7&output=html",
+    "lat": 30.2394137,
+    "lon": 120.1291445
+  },
+  "locationInfo": [
+    {
+      "title": "📍 地铁",
+      "desc": "地铁 1 号线「凤起路」站 B 出口，步行约 15 分钟。\n或乘公交至「断桥」站，步行约 5 分钟。"
+    },
+    {
+      "title": "📍 停车",
+      "desc": "酒店地下停车场免费停车 2 小时，\n在宴会厅门口服务台领取停车券。"
+    }
+  ],
+  "emojis": [
+    "❤️",
+    "💛",
+    "💌",
+    "🥹",
+    "🥳",
+    "👰🏻",
+    "🤵🏻",
+    "🤍",
+    "✨",
+    "💍",
+    "💒",
+    "💕",
+    "😍",
+    "🔔",
+    "💘"
+  ]
+}
